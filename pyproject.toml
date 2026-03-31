@@ -29,7 +29,7 @@ embeddings = ["litellm>=1.59.0,<2"]
 
 [project.urls]
 Homepage = "https://plotwise.io"
-Repository = "https://github.com/plotwise/plotwise-data"
+Repository = "https://github.com/espinetandreu/plotwise-data"
 
 [build-system]
 requires = ["hatchling"]
